@@ -6,12 +6,6 @@
 
 ---
 
-## 🌐 Live Demo
-
-🔗 **[Try Yumzy Now!](https://yumzy-frontend-cmii.onrender.com/)**
-
----
-
 ## ✨ Features at a Glance
 
 - 🤖 **AI Chatbot Assistant** – Smart food suggestions & order help  
